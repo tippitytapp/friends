@@ -11,3 +11,5 @@ server.get('/', (req, res) => {
         api: "API connected successfully"
     })
 })
+
+module.exports = server;
