@@ -1,5 +1,5 @@
 const server = require('./api/server.js');
-require('dotenv').config();
+require('dotenv').config({ quiet: true });
 const colors = require('colors');
 const morgan = require('morgan');
 const PORT = process.env.PORT;
